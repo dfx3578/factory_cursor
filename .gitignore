@@ -1,0 +1,21 @@
+# Node / frontend
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.local
+.env
+.env.*
+!.env.example
+
+# Java / backend
+backend/target/
+*.class
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.iml
